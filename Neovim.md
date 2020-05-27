@@ -1,3 +1,14 @@
+# Neovim
+
+## pynvim
+Deoplete uses this. 
+```
+Supports python 2.7, and 3.4 or later.
+
+pip2 install pynvim
+pip3 install pynvim
+```
+
 ## vim-plug
 To install vim-plug:
 ```
