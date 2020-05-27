@@ -1,3 +1,3 @@
 # Dotfiles
 
-My MacOS dotfiles for iterm2! 
+My MacOS dotfiles for iterm2! Incomplete pages.
