@@ -1,4 +1,4 @@
-#Zsh
+# Zsh
 
 ## Base16 Colors
 To install: 
