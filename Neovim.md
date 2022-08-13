@@ -16,4 +16,8 @@ Then call `:PlugInstall` within neovim to install all plugins.
 Deoplete requires pynvim. To install pynvim, use Python's package manager:
 ```
 pip3 install pynvim
+
+##LanguageClient-neovim (https://github.com/autozimu/LanguageClient-neovim)
+
+It seems like like a manual build is required for this plugin. To do so, follow this here: https://github.com/autozimu/LanguageClient-neovim/issues/1236
 ```
