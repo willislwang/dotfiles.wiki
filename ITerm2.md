@@ -1,6 +1,6 @@
 # ITerm2
 
-Just some miscellaneous options here will add more later. 
+Options to make Iterm2 looking good on the eyes.
 
 ## Font
 TODO
