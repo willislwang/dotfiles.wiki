@@ -3,6 +3,6 @@
 Options to make Iterm2 looking good on the eyes.
 
 ## Font
-TODO
-## Settings
-Font size: `View -> Size Changes Update Profile`
+A good monospace font: https://github.com/tonsky/FiraCode
+
+To edit font text and size: `Preferences -> Profiles -> Text`
