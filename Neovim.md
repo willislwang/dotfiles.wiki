@@ -10,9 +10,11 @@ pip3 install pynvim
 ```
 
 ## vim-plug
+The large majority of my neovim plugins are managed using vim-plug, a package manager within neovim.
+
 To install vim-plug:
 ```
 curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs \
     https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
 ```
-After so go into neovim and call `:PlugInstall` to install all plugins.
+Then call `:PlugInstall` within neovim to install all plugins.
