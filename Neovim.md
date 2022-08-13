@@ -20,4 +20,4 @@ pip3 install pynvim
 
 ##LanguageClient-neovim (https://github.com/autozimu/LanguageClient-neovim)
 
-It seems like a manual build is required to work on arm64 machines. To do so, follow this here: https://github.com/autozimu/LanguageClient-neovim/issues/1236.
+It seems like a manual rust build is required to work on arm64 machines. To do so, follow this here: https://github.com/autozimu/LanguageClient-neovim/issues/1236.
