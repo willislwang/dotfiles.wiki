@@ -1,0 +1,1 @@
+Good resource: https://blog.dsubachev.com/install-a-tiling-window-manager-on-your-mac/
